@@ -1,0 +1,33 @@
+{
+ "n": 6079,
+ "name": "City Work & Income Guide",
+ "function": "Guide to free qualification courses",
+ "palette": "#34d399",
+ "layout": "catalog",
+ "port": 60790,
+ "defaults": [
+  45.0,
+  15.0,
+  3.0,
+  7.0
+ ],
+ "result": [
+  30,
+  4.29,
+  36.0,
+  33.33
+ ],
+ "inputs": [
+  "Free courses to compare in the guide",
+  "Already compared",
+  "Courses compared per week",
+  "Weeks of comparing"
+ ],
+ "outputs": [
+  "Still to compare",
+  "Needed per week",
+  "Projected compared",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 28 L112 50 L60 72 L8 50 Z\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M34 62 v22 c0 8 52 8 52 0 V62 M104 56 v26\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
